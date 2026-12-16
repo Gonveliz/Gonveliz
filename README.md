@@ -38,9 +38,6 @@ I design and evolve reliable cloud platforms that help engineering teams ship fa
 **Wayni — Senior DevOps / SRE Engineer**  
 Leading Kubernetes and Helm modernization, secrets and configuration standards, autoscaling, centralized ELK observability and AI agent automation.
 
-**Traxión — DevOps Consultant**  
-Modernizing delivery with Helm and GitHub Actions, advancing Terraform practices, and improving cloud architecture, reliability and cost efficiency.
-
 ## Toolbox
 
 | Cloud & platforms | Containers & orchestration | IaC & automation |
