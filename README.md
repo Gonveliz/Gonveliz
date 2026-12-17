@@ -28,7 +28,7 @@ I design and evolve reliable cloud platforms that help engineering teams ship fa
 
 | | Outcome |
 |---|---|
-| **50+ microservices** | Migrated to a centralized Helm platform with zero downtime, as part of a company-wide platform modernization. |
+| **70+ microservices** | Migrated to a centralized Helm platform with zero downtime, as part of a company-wide platform modernization. |
 | **US$10K+ / year** | Cut annual AWS spend through a FinOps program, including a ~97% CloudWatch cost reduction. |
 | **High-concurrency platforms** | Built and operated scalable Azure / AKS infrastructure for large registration events. |
 | **Enterprise delivery** | Supported CI/CD and cloud automation for Aeroméxico's large-scale airline environment. |
