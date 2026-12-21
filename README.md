@@ -21,7 +21,7 @@ I design and evolve reliable cloud platforms that help engineering teams ship fa
 - Building and modernizing Kubernetes platforms with **Helm, GitOps and reusable deployment standards**.
 - Designing secure, repeatable cloud infrastructure with **Terraform, CloudFormation and automation**.
 - Improving delivery through **GitHub Actions, Azure DevOps and production-ready CI/CD strategies**.
-- Turning telemetry into action with **ELK, Datadog, Grafana, RUM and structured alerting**.
+- Turning telemetry into action with **ELK, Datadog, Prometheus, Grafana, RUM and structured alerting**.
 - Building **AI agent workflows** that automate Helm migrations, secrets management and alerting, with human approval gates.
 
 ## Selected impact
@@ -46,7 +46,7 @@ Leading Kubernetes and Helm modernization, secrets and configuration standards, 
 
 | CI/CD | Observability | Reliability & security |
 |---|---|---|
-| GitHub Actions · Azure DevOps · GitLab CI/CD · Jenkins · Harness · CodePipeline | ELK · Datadog · Grafana · RUM · CloudWatch | Incident response · RCA · SLI/SLO · Autoscaling · Secrets strategy · FinOps |
+| GitHub Actions · Azure DevOps · GitLab CI/CD · Jenkins · Harness · CodePipeline | ELK · Datadog · Prometheus · Grafana · RUM · CloudWatch | Incident response · RCA · SLI/SLO · Autoscaling · Secrets strategy · FinOps |
 
 ---
 
